@@ -6,3 +6,5 @@ VISTA PREVIA WHATSAPP - GRADUACIÓN 2026
 4. En WhatsApp comparte https://scm-2026.github.io/secundaria/
 5. Si no aparece de inmediato, puede existir caché de WhatsApp. Comprueba que la imagen abre en https://scm-2026.github.io/secundaria/vista-previa-whatsapp.jpg; vuelve a compartir luego de que GitHub Pages publique cambios.
 6. Las etiquetas Open Graph solamente cambian el HTML de la cabecera; la portada visual permanece idéntica.
+
+ACTUALIZACION: Nueva imagen dorada solo escudo, textos y borde dorado (1200 x 630).
