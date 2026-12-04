@@ -1,0 +1,21 @@
+VISTA PREVIA DE WHATSAPP — FRATELLI DELLA VITA 2026
+
+1. En GitHub abre el repositorio scm-2026/secundaria.
+2. Sube TODO el contenido de este ZIP a la raíz del repositorio (o carpeta de publicación de GitHub Pages).
+   NO subas el ZIP cerrado como si fuese una página web.
+3. Comprueba que el archivo index.html y la imagen vista-previa-fratelli-2026-v2.jpg queden al mismo nivel.
+4. Espera a que termine la publicación de GitHub Pages.
+5. Abre en tu navegador esta URL DIRECTA a la imagen:
+   https://scm-2026.github.io/secundaria/vista-previa-fratelli-2026-v2.jpg
+   Si no carga, la imagen aún no se publicó o se colocó en otra carpeta.
+6. Abre el sitio: https://scm-2026.github.io/secundaria/
+7. Copia y comparte el enlace de la página en un mensaje NUEVO de WhatsApp.
+   Si WhatsApp retiene la vista previa antigua, prueba:
+   https://scm-2026.github.io/secundaria/?v=2
+   Ese parámetro cambia la URL de la página para intentar evitar su caché.
+
+IMPORTANTE: El ZIP actualizado contiene etiquetas og:image con la URL absoluta.
+La generación de la miniatura depende también de que WhatsApp vuelva a consultar el sitio.
+No hay garantía de aparición inmediata en cada mensaje o cliente WhatsApp.
+
+La portada y la invitación visibles permanecen intactas.

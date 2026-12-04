@@ -1,0 +1,10 @@
+GRADUACIÓN FRATELLI DELLA VITA — 2026
+Fecha: viernes 18 de diciembre de 2026, 5:00 p. m.
+
+1. Extraiga todos los archivos de este ZIP.
+2. Suba su CONTENIDO a la raíz del repositorio "secundaria" de GitHub Pages, con index.html, invitacion.html, las carpetas fotos/ y audio/ y vista-previa-fratelli-2026-final.jpg.
+3. Confirme que https://scm-2026.github.io/secundaria/vista-previa-fratelli-2026-final.jpg muestre la imagen completa directamente en el navegador (si no abre, falta publicar el JPG).
+4. Compruebe que https://scm-2026.github.io/secundaria/ tenga la última versión; pruebe compartir en un chat NUEVO de WhatsApp. WhatsApp puede guardar en caché previsualizaciones antiguas, que no se pueden forzar desde el ZIP.
+
+IMPORTANTE: el ZIP no publica archivos por sí solo. La imagen de WhatsApp solo aparecerá después de subir los archivos al repositorio y de que WhatsApp actualice su caché.
+Se actualizaron 27 imágenes desde la carpeta de Google Drive aportada. La imagen original PNG incluida en Drive se convirtió a JPG para mantener el esquema de fotos local; se conservó el resto del sitio.
